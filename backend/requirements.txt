@@ -2,7 +2,10 @@ asgiref==3.13.0
 Django==6.1.4
 django-cors-headers
 dj-database-url
+django-filter
+django-sslserver
 djangorestframework
+djangorestframework-simplejwt
 drf-nested-routers
 gunicorn
 psycopg2-binary
